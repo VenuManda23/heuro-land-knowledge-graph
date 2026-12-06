@@ -1,0 +1,4 @@
+parcel_id,khasra_no,khata_no,village,village_code,tehsil,tehsil_code,district,district_code,state,area_hectare,area_sqm,co_holder_count,source_status
+P001,798,00155,Mataur,118661,Sardhana,00732,Meerut,138,Uttar Pradesh,0.025,250,16,Uncertified online Khatauni copy
+P002,800,,,,,,,,,,,,Not yet extracted
+P003,1361,,,,,,,,,,,,Not yet extracted
